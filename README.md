@@ -1,126 +1,76 @@
-# ⚾ Sistema de Mercado de Fichajes
+# ⚾ Baseball Transfer Manager | Core Logic & SQA 
 
-## 📌 Descripción
+## 📌 Contexto del Proyecto
 
-Este proyecto consiste en el desarrollo de una aplicación de escritorio en Java que simula un **mercado de fichajes deportivos**, inspirado en el funcionamiento real de ligas profesionales.
+Este repositorio contiene mi participación técnica en el desarrollo de un **sistema de mercado de fichajes deportivos**, construido en Java bajo arquitectura MVC. El software simula la gestión centralizada de jugadores, equipos y contratos en un entorno de ligas profesionales.
 
-El sistema permite gestionar de manera centralizada la información de jugadores, equipos y contratos, facilitando procesos como transferencias, evaluación de rendimiento y toma de decisiones estratégicas dentro de un entorno deportivo.
-
----
-
-## 🎯 Problemática
-
-En muchos contextos deportivos, la gestión de jugadores y equipos puede volverse desorganizada:
-
-* Los datos se manejan de forma manual o dispersa
-* Los contratos no se controlan de manera eficiente
-* Las transferencias pueden generar inconsistencias
-* El valor de los jugadores no se actualiza en función de su rendimiento real
-
-Esto dificulta la planificación, el análisis y la toma de decisiones.
+**Autor del Portafolio:** Lucas Guerra (Estudiante de Desarrollo de Software, ITLA).
 
 ---
 
-## 💡 Solución
+## 🎯 Mi Impacto Estratégico en el Proyecto
 
-Este sistema propone una solución estructurada mediante una aplicación que:
+En este desarrollo en equipo (TechBridge), mi responsabilidad se centró en blindar la aplicación contra fallos y construir la capa lógica de seguridad. Mis aportes principales fueron:
 
-* Centraliza toda la información relevante
-* Automatiza procesos clave
-* Simula un mercado de fichajes dinámico y realista
+### 🛡️ 1. Lógica de Negocios y Seguridad (Backend)
+Desarrollo del módulo `EquipoService`, actuando como aduana estricta entre la interfaz de usuario y la base de datos SQL:
+* **Filtros de integridad:** Implementación de reglas de negocio para rechazar objetos nulos, IDs corruptos (negativos o en cero) y campos vacíos.
+* **Manejo de Excepciones:** Prevención de colapsos del sistema (crasheos) mediante el control de errores antes de la inyección de datos en el Repositorio.
 
----
-
-## 🚀 Funcionalidades Principales
-
-* 🔐 **Login de usuario**
-  Acceso seguro al sistema mediante autenticación.
-
-* 🏟️ **Registro de equipos**
-  Creación y gestión de equipos deportivos.
-
-* 👤 **Gestión de jugadores**
-  Registro, consulta y administración de jugadores.
-
-* 🔄 **Asignación de jugadores a equipos**
-  Relación directa entre jugadores y equipos.
-
-* 💰 **Transferencias entre equipos**
-  Simulación de fichajes dentro del sistema.
-
-* 📄 **Gestión de contratos**
-  Control de inicio, duración y vencimiento.
-
-* 🆓 **Agentes libres automáticos**
-  Los jugadores pasan a estado libre cuando su contrato expira.
-
-* 📊 **Actualización de valor del jugador**
-  El valor se ajusta dinámicamente según sus estadísticas.
-
-* 📈 **Consulta y comparación**
-  Visualización y análisis de jugadores y equipos.
+### 🧪 2. Software Quality Assurance (SQA)
+Liderazgo en la auditoría y estabilidad operativa del sistema:
+* **Pruebas de Estrés:** Ejecución de testing destructivo sobre operaciones CRUD y autenticación.
+* **Cero Errores de Ejecución:** Detección de trampas de diseño en el frontend y documentación de casos de prueba para garantizar un despliegue estable y seguro.
 
 ---
 
-## 🧠 Arquitectura del Sistema
+## 💡 Problemática y Solución del Sistema
 
-El proyecto está estructurado siguiendo el patrón **MVC (Modelo - Vista - Controlador)**, lo que permite:
+**El Problema:** La gestión deportiva manual genera inconsistencias en los contratos, pérdida del historial de transferencias y desajustes en el valor real de los jugadores frente a su rendimiento.
 
-* Separación clara de responsabilidades
-* Mayor mantenibilidad del código
-* Escalabilidad del sistema
-* Trabajo en equipo más organizado
-
-### 🔹 Capas del sistema:
-
-* **Vista (UI - Java Swing):** Interfaz gráfica para el usuario
-* **Controlador:** Manejo de eventos y comunicación entre capas
-* **Servicio:** Lógica de negocio
-* **Repositorio:** Acceso a datos (base de datos)
+**La Solución:** Un sistema MVC que centraliza la información, automatiza el cálculo de valores por estadísticas y simula un mercado dinámico.
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## 🚀 Funcionalidades Principales del Software
 
-* **Java** (Aplicación de escritorio)
-* **Java Swing** (Interfaz gráfica)
-* **MySQL** (Base de datos)
-* **POO (Programación Orientada a Objetos)**
-* **Patrón MVC**
-
----
-
-## ▶️ Cómo Ejecutar el Proyecto
-
-1. Clonar o descargar este repositorio
-2. Abrir el proyecto en NetBeans (o cualquier IDE compatible con Java)
-3. Configurar la conexión a la base de datos (si aplica)
-4. Ejecutar la clase principal del sistema
+* 🔐 **Autenticación:** Login seguro con conexión a base de datos.
+* 🏟️ **Gestión de Entidades:** CRUD completo y validado para Equipos y Jugadores.
+* 🔄 **Motor de Transferencias:** Lógica de fichajes y asignación de rosters.
+* 📄 **Control de Contratos:** Monitoreo de vigencia y liberación automática de agentes libres.
+* 📊 **Estadísticas Dinámicas:** Actualización algorítmica del valor del jugador según su rendimiento en el campo.
 
 ---
 
-## 📸 Flujo General del Sistema
+## 🧠 Arquitectura y Tecnologías (Stack Técnico)
 
-1. El usuario inicia sesión
-2. Registra equipos y jugadores
-3. Asigna jugadores a equipos
-4. Gestiona contratos
-5. Realiza transferencias
-6. Consulta estadísticas y compara jugadores
+El sistema opera bajo un patrón **MVC (Modelo-Vista-Controlador)** estricto, aislando la persistencia de datos de la interfaz de usuario.
+
+* **Lenguaje:** Java
+* **Interfaz Gráfica (UI):** Java Swing
+* **Base de Datos:** MySQL / JDBC
+* **Control de Versiones:** Git / GitHub
+
+---
+
+## 👥 Equipo Original de Desarrollo (TechBridge)
+
+El proyecto base fue construido en colaboración mediante metodologías ágiles de integración:
+
+| Integrante       | Área de Especialidad                 |
+|------------------|--------------------------------------|
+| **Lucas Guerra** | **Lógica de Negocios (Service) & SQA** |
+| Gilber Vido      | Backend & Arquitectura               |
+| Joshua           | Base de Datos & Persistencia         |
+| Surky            | Frontend (UX/UI) & Diseño            |
+| Pedro Parra      | Assistant Developer                  |
 
 ---
 
-## 👥 Equipo de Desarrollo
+## ▶️ Despliegue Local
 
-**Techbridge**
-
-| Nombre           | Rol                          |
-|------------------|------------------------------|
-| Gilber Vido     | Backend Developer            |
-| Lucas Guerra     | QA Tester                    |
-| Joshua           | Backend & Base de Datos      |
-| Surky            | Arquitecta & Frontend        |
-| Pedro Parra      | Assistant Developer          |
-
----
+1. Clonar este repositorio: `git clone https://github.com/Lucas48565/baseball-transfer-manager-qa.git`
+2. Importar el proyecto en Apache NetBeans (o IDE compatible).
+3. Configurar las credenciales JDBC para la conexión a MySQL.
+4. Compilar y ejecutar la clase principal.
 
